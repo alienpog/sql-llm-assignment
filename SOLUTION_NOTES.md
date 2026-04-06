@@ -32,7 +32,7 @@ After:
 - LLM model: gpt-4o-mini
 - Unit test success: 100%
 - Average latency: ~10–15s
-- Token usage: 500–700 per request
+- Token usage: 4.91kper request
 - LLM calls: 1–2 per request
 - SQL validation prevented invalid queries from executing
 - Graceful handling for empty or unanswerable prompts
